@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cards — サポート</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f4f7fb;
+    --surface: #ffffff;
+    --text: #1b2430;
+    --muted: #5d6b7c;
+    --accent: #2f6df6;
+    --border: #e1e8f0;
+    --tint: #eaf1fe;
+    --tint-border: #2f6df6;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f141b;
+      --surface: #161d26;
+      --text: #e7edf4;
+      --muted: #9aa9ba;
+      --accent: #6ea4ff;
+      --border: #28323e;
+      --tint: #17263c;
+      --tint-border: #6ea4ff;
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 2.5rem 1.25rem 4rem;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans",
+                 "Helvetica Neue", Arial, "Noto Sans JP", sans-serif;
+    line-height: 1.85;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  main { max-width: 44rem; margin: 0 auto; }
+
+  header { text-align: center; margin-bottom: 2rem; }
+
+  .app-name {
+    font-size: 1.9rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin: 0 0 0.2rem;
+  }
+
+  .page-label { color: var(--muted); margin: 0; font-size: 1rem; }
+
+  .meta { color: var(--muted); font-size: 0.85rem; margin-top: 0.6rem; }
+
+  nav {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin: 1.5rem 0 2rem;
+  }
+
+  nav a, nav span {
+    font-size: 0.9rem;
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    text-decoration: none;
+    color: var(--accent);
+  }
+
+  nav span[aria-current] {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+    font-weight: 600;
+  }
+
+  section {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.6rem 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+    margin: 0 0 1.1rem;
+    padding-bottom: 0.55rem;
+    border-bottom: 2px solid var(--border);
+  }
+
+  h3 { font-size: 1.02rem; margin: 1.6rem 0 0.4rem; }
+  h3:first-of-type { margin-top: 0; }
+
+  p { margin: 0.5rem 0; }
+
+  .lead { color: var(--muted); margin: 0 0 1.4rem; }
+
+  dl { margin: 0; }
+  dt { font-weight: 600; margin-top: 1.5rem; }
+  dt:first-of-type { margin-top: 0; }
+  dd { margin: 0.4rem 0 0; color: var(--muted); }
+
+  ul { padding-left: 1.3rem; margin: 0.5rem 0; }
+  li { margin: 0.3rem 0; }
+
+  .callout {
+    background: var(--tint);
+    border-left: 3px solid var(--tint-border);
+    border-radius: 8px;
+    padding: 0.9rem 1.1rem;
+    margin: 1.2rem 0 0;
+  }
+  .callout p { margin: 0; }
+
+  a { color: var(--accent); }
+
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin-top: 2.5rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="app-name">Cards</p>
+    <p class="page-label">サポート</p>
+  </header>
+
+  <nav>
+    <span aria-current="page">サポート</span>
+    <a href="privacy.html">プライバシーポリシー</a>
+  </nav>
+
+  <section>
+    <p class="lead">
+      Cards は、写真や自由な項目を「カード」として蓄積・整理できる、
+      自分専用のカード型データベースアプリです。
+      行ってみたい店、所有機器の台帳、ライフログ、食事記録など、
+      台帳ごとに記録したい項目を自由に決めて使えます。
+    </p>
+
+    <h2>よくある質問</h2>
+
+    <dl>
+      <dt>台帳とカードの違いは？</dt>
+      <dd>
+        台帳は「入れ物」、カードはその中の 1 件の記録です。
+        まず台帳を作り、その台帳で記録したい項目（メーカー、購入日、メモ など）を決めます。
+        あとは台帳を開いて「＋」でカードを追加していくだけです。
+        台帳を作るときにテンプレートを選べば、項目があらかじめ用意されます。
+      </dd>
+
+      <dt>データはどこに保存されますか？</dt>
+      <dd>
+        お使いの iPhone の中だけです。外部のサーバーに送信されることは一切ありません。
+        iCloud 同期には対応していません（将来のバージョンで検討中です）。
+        詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。
+      </dd>
+
+      <dt>写真を取り込むと、写真ライブラリの元の写真はどうなりますか？</dt>
+      <dd>
+        Cards は選択した写真をアプリの中へコピーして保存します。
+        取り込んだあとの元の写真をどうするかは、
+        「毎回確認する」「元画像を残す」「取り込み後に削除する」から選べます（設定でいつでも変更できます）。
+        削除する場合も、必ず iOS 標準の確認画面が表示され、お客様が承認したときだけ削除されます。
+      </dd>
+
+      <dt>写真の画質は落ちますか？</dt>
+      <dd>
+        いいえ。取り込んだ写真は元の画質のまま保存されます。
+        ProRAW 形式の写真だけは、容量の都合で高画質の HEIC 形式へ変換して保存されます
+        （取り込みのときに画面でお知らせします）。
+      </dd>
+
+      <dt>バックアップはできますか？</dt>
+      <dd>
+        できます。設定の「バックアップを書き出す」で、
+        すべての台帳・カード・写真を 1 つの ZIP ファイルへ書き出せます。
+        機種変更のときは、新しい iPhone の Cards で「バックアップから復元する」を選び、
+        そのファイルを指定してください。
+      </dd>
+
+      <dt>アプリを削除するとデータはどうなりますか？</dt>
+      <dd>
+        アプリの中のデータと写真はすべて削除され、元に戻せません。
+        大切なデータは、あらかじめバックアップを書き出して
+        「ファイル」アプリや iCloud Drive などへ保存しておいてください。
+      </dd>
+
+      <dt>カードや台帳を削除したら元に戻せますか？</dt>
+      <dd>
+        戻せません。削除の前には必ず確認画面が表示されます。
+        カードで使用中の選択肢や、値が保存されている項目を削除しようとしたときも、
+        影響をお伝えしたうえでないと削除できないようにしています。
+      </dd>
+    </dl>
+
+    <div class="callout">
+      <p>
+        Cards のデータはこの iPhone の中だけに保存されます。
+        機種変更や万一の故障に備えて、ときどきバックアップを書き出しておくことをおすすめします。
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>お問い合わせ</h2>
+    <p>
+      ご質問・ご要望・不具合のご報告は、以下のメールアドレスまでお気軽にご連絡ください。
+    </p>
+    <p><a href="mailto:dashes-05-elm@icloud.com">dashes-05-elm@icloud.com</a></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Kiyofumi MATSUMOTO</p>
+  </footer>
+</main>
+</body>
+</html>
